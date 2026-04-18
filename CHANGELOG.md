@@ -1,4 +1,4 @@
-## 1.0.0
+## 1.0.1
 
 - Initial release
 - `create` command: scaffold full clean architecture structure

@@ -1,19 +1,17 @@
 name: clean_arch_cli
-description: >-
-  A Dart CLI tool that scaffolds Flutter clean architecture folder structure
-  with full boilerplate. Supports BLoC, Riverpod, and ChangeNotifier.
-  Run once, get a production-ready project layout.
-version: 1.0.0
-homepage: https://github.com/yourusername/clean_arch_cli
-repository: https://github.com/yourusername/clean_arch_cli
-issue_tracker: https://github.com/yourusername/clean_arch_cli/issues
+description: A Dart CLI tool to scaffold Flutter clean architecture projects with BLoC, Riverpod, and ChangeNotifier.
+version: 1.0.1
+
+homepage: https://github.com/MuhammadSohail12/clean_arch_cli
+repository: https://github.com/MuhammadSohail12/clean_arch_cli
+issue_tracker: https://github.com/MuhammadSohail12/clean_arch_cli/issues
 
 topics:
   - flutter
+  - dart
   - cli
   - clean-architecture
-  - code-generation
-  - dart
+  - scaffolding
 
 environment:
   sdk: ">=3.0.0 <4.0.0"
